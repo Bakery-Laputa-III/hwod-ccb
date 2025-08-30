@@ -1,0 +1,17 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "🐛 C++",
+            "type": "lldb",
+            "request": "launch",
+            "program": "${workspaceFolder}/bin/AI面板识别",
+            "args": [],
+            "cwd": "${workspaceFolder}/i",
+            "sourceLanguages": ["cpp"],
+            "preLaunchTask": "build-to-bin",
+            "console": "integratedTerminal"
+        },
+
+    ]
+}
